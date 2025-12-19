@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Signup - Rentify</title>
+  {% load static %}
+  <link rel="stylesheet" href="{% static 'signup.css' %}">
+</head>
+<body>
+  <div class="login-container">
+    <h2>Welcome to Rentify</h2>
+
+    {% if error %}
+      <div class="error-message">{{ error }}</div>
+    {% endif %}
+
+    <form method="POST">
+      {% csrf_token %}
+
+      <div class="form-group">
+        <label for="username">Username</label>
+        <input type="text" name="username" id="username" placeholder="Choose a username" required>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" name="email" id="email" placeholder="Enter your email" required>
+      </div>
+
+      <div class="form-group">
+        <label for="phone">Phone Number</label>
+        <input type="tel" name="phone" id="phone" placeholder="Enter your phone number" minlength="11" maxlength="11" required>
+      </div>
+
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" name="password" id="password" placeholder="Create a password" required minlength="6">
+      </div>
+
+      <div class="form-group checkbox-group">
+        <input type="checkbox" id="owner" name="owner">
+        <label for="owner">Register as an Render (Property Owner)?</label>
+      </div>
+
+      <button type="submit">Signup</button>
+    </form>
+
+    <p class="signup-text">Already have an account? <a href="{% url 'login' %}">Login</a></p>
+  </div>
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rentify - Transform Your Rental Business</title>
+   {% load static %}
+  <link rel="stylesheet" href="{% static 'my_home.css' %}">
+</head>
+<body>
+ 
+<!-- Brand Section -->
+<section class="brand-section">
+    <h2>Rentify</h2>
+</section>
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="floating">Transform Your Rental Business</h1>
+            <p>The most powerful plug 'n' go software to launch your online rental and recommerce empire in minutes</p>
+            <a href="signup" class="btn btn-primary">Get Started</a>
+            <a href="login" class="btn btn-primary">Login</a>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <h2 class="section-title">Why Choose Rentify?</h2>
+        <p class="section-subtitle">Everything you need to succeed, all in one place</p>
+        
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">⚡</div>
+                <h3>Lightning Fast Setup</h3>
+                <p>Get your rental business online in minutes, not days. No technical skills required.</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">🎯</div>
+                <h3>Real-Time Bookings</h3>
+                <p>Easy-to-use interface with real-time availability and instant booking confirmations.</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">🔄</div>
+                <h3>Seamless Integration</h3>
+                <p>Connect with your favorite tools and platforms effortlessly.</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">🛒</div>
+                <h3>Ready-to-Use Store</h3>
+                <p>Beautiful online storefront that converts visitors into customers.</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">📊</div>
+                <h3>Smart Inventory</h3>
+                <p>Manage your inventory intelligently with automated tracking and alerts.</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">💰</div>
+                <h3>Maximize Revenue</h3>
+                <p>Advanced analytics and pricing tools to optimize your earnings.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-number">10K+</div>
+                <div class="stat-label">Active Businesses</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">$50M+</div>
+                <div class="stat-label">Revenue Generated</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">99.9%</div>
+                <div class="stat-label">Uptime Guaranteed</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">24/7</div>
+                <div class="stat-label">Customer Support</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="cta-content">
+            <h2>Ready to Start Your Journey?</h2>
+            <p>Join thousands of successful businesses already using Rentify. Start your free trial today - no credit card required.</p>
+            <a href="login" class="btn btn-primary">Get Started Now </a>
+        </div>
+    </section>
+
+    <script>
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+            });
+        });
+
+        // Nav background on scroll
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 100) {
+                nav.style.background = 'rgba(10, 14, 39, 0.95)';
+            } else {
+                nav.style.background = 'rgba(10, 14, 39, 0.8)';
+            }
+        });
+    </script>
+</body>
+</html>

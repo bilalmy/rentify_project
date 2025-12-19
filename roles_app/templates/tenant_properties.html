@@ -1,0 +1,50 @@
+{% extends "tenant_base.html" %}
+
+{% load static %}
+
+{% block title %}My Properties - Rentify{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'tenant_properties.css' %}">
+{% endblock %}
+
+{% block subtitle %}
+View all your booked properties and payment details.
+{% endblock %}
+
+{% block content %}
+
+<div class="mb-5">
+
+  <h3 class="section-title">💰 My Booked Properties</h3>
+
+  {% if booked_properties %}
+    <div class="row g-4">
+      {% for payment in booked_properties %}
+        <div class="col-md-6 col-lg-4">
+          <div class="book-card h-100">
+            <h5>{{ payment.property.title }}</h5>
+
+            <p class="mb-2">💵 <strong>Paid:</strong> Rs. {{ payment.amount }}</p>
+
+            <span class="badge bg-success mb-3 d-inline-block">
+              {{ payment.status }}
+            </span>
+
+            <a href="{% url 'property_details' payment.property.id %}"
+               class="btn btn-details">
+              View Details
+            </a>
+          </div>
+        </div>
+      {% endfor %}
+    </div>
+  {% else %}
+    <div class="no-data">
+      No booked properties yet.
+    </div>
+  {% endif %}
+
+</div>
+
+{% endblock %}

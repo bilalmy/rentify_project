@@ -1,0 +1,32 @@
+body {
+      background: linear-gradient(135deg, #6c63ff, #4e4ee8);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 30px;
+    }
+
+    .card {
+      border: none;
+      border-radius: 15px;
+      overflow: hidden;
+    }
+
+    .card-header {
+      background: #4c55e6 !important;
+      text-align: center;
+      padding: 25px;
+    }
+
+    .form-control, .form-select {
+      border-radius: 10px;
+      padding: 12px;
+    }
+
+    .btn-custom {
+      width: 160px;
+      padding: 10px;
+      border-radius: 10px;
+      font-size: 16px;
+    }

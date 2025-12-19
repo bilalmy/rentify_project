@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Payments Received - Rentify</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  {% load static %}
+  <link rel="stylesheet" href="{% static 'owner_payments.css' %}">
+  <link rel="stylesheet" href="{% static 'owner_dashboard.css' %}">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="{% url 'owner_dashboard' %}">🏠 Rentify</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMain">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link {% if request.resolver_match.url_name == 'owner_dashboard' %}active{% endif %}" 
+             href="{% url 'owner_dashboard' %}">Dashboard</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link {% if request.resolver_match.url_name == 'add_property' %}active{% endif %}" 
+             href="{% url 'add_property' %}">Add Property</a>
+      <li class="nav-item">
+          <a class="nav-link {% if request.resolver_match.url_name == 'owner_applications' %}active{% endif %}" 
+             href="{% url 'owner_applications' %}">Applications</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link {% if request.resolver_match.url_name == 'owner_payments' %}active{% endif %}" 
+             href="{% url 'owner_payments' %}">View Payments</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link {% if request.resolver_match.url_name == 'profile' %}active{% endif %}" 
+             href="{% url 'profile' %}">Profile</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-danger" href="{% url 'logout' %}">Logout</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- MAIN CONTENT -->
+<div class="container my-5">
+    <h3 class="mb-4 page-title">Payments Received</h3>
+
+    {% if payments.exists %}
+    <div class="table-responsive shadow-lg rounded">
+        <table class="table table-hover align-middle text-center payments-table">
+            <thead class="table-header">
+                <tr>
+                    <th>Tenant</th>
+                    <th>Property</th>
+                    <th>Amount</th>
+                    <th>Status</th>
+                    <th>Date</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for p in payments %}
+                <tr>
+                    <td>{{ p.tenant.username }}</td>
+                    <td>{{ p.book.title }}</td>
+                    <td>Rs. {{ p.amount }}</td>
+                    <td>
+                        {% if p.status == 'Paid' %}
+                            <span class="badge bg-success">{{ p.status }}</span>
+                        {% else %}
+                            <span class="badge bg-warning text-dark">{{ p.status }}</span>
+                        {% endif %}
+                    </td>
+                    <td>{{ p.created_at|date:"M d, Y H:i" }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+    {% else %}
+        <div class="alert alert-info text-center shadow-sm mt-4">
+            No payments received yet.
+        </div>
+    {% endif %}
+
+
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

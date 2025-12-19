@@ -1,0 +1,114 @@
+/* ===== GENERAL ===== */
+body {
+    background: #f5f6f8;
+    font-family: "Inter", sans-serif;
+    padding-top: 70px; /* space for fixed navbar */
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 999;
+    background: linear-gradient(90deg, #6c63ff, #4c46e5);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    padding: 0.6rem 1rem;
+    transition: 0.3s;
+}
+.navbar-brand {
+    font-size: 1.6rem;
+    color: white !important;
+    letter-spacing: 1px;
+    font-weight: 700;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+}
+.navbar-nav .nav-link {
+    color: white !important;
+    font-weight: 500;
+    margin-left: 8px;
+    padding: 6px 14px;
+    border-radius: 50px;
+    transition: 0.3s;
+}
+.navbar-nav .nav-link:hover {
+    background: rgba(255,255,255,0.2);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+.navbar-nav .nav-link.active {
+    background: white;
+    color: #4c46e5 !important;
+    font-weight: 600;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* ===== STATS CARDS ===== */
+.stats-box {
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    text-align: center;
+    transition: 0.3s;
+}
+.stats-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+.stats-box h3 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+.stats-box p {
+    color: #555;
+    font-weight: 500;
+    margin: 0;
+}
+
+/* ===== CARDS ===== */
+.card-custom {
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    margin-bottom: 20px;
+    transition: 0.3s;
+    background: #fff;
+}
+.card-custom:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* ===== TABLES ===== */
+.table thead th {
+    border-bottom: 2px solid #dee2e6;
+}
+.table-hover tbody tr:hover {
+    background-color: rgba(76, 70, 229, 0.05);
+    transition: 0.3s;
+}
+
+/* ===== BUTTONS ===== */
+.btn-custom {
+    padding: 6px 14px;
+    font-size: 14px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+.btn-custom:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .stats-box h3 {
+        font-size: 1.5rem;
+    }
+    .navbar-nav .nav-link {
+        margin-left: 0;
+        margin-bottom: 5px;
+    }
+}

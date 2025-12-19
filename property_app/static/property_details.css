@@ -1,0 +1,24 @@
+body {
+      background-color: #f7f8fa;
+      font-family: "Inter", sans-serif;
+    }
+    .property-card {
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(40, 94, 193, 0.1);
+      overflow: hidden;
+    }
+    .card-img-top {
+      height: 400px;
+      object-fit: cover;
+    }
+    .owner-info {
+      background: #f1f5f9;
+      padding: 10px 15px;
+      border-radius: 6px;
+      margin-bottom: 15px;
+    }
+    .btn-apply {
+      background-color: #0d6efd;
+      color: white;
+    }
+    

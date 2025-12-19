@@ -1,0 +1,91 @@
+/* properties.css */
+
+.properties-page {
+    background: #f4f6f8;
+    min-height: 100vh;
+    padding: 150px 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+}
+
+/* ===== PAGE TITLE ===== */
+.properties-page .page-title {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #222;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Property image in table */
+.property-img {
+    width: 80px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+/* Table styling */
+.table {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    margin-top: 0; /* remove top space */
+}
+
+/* Table head styling */
+.table thead {
+    background: rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(6px);
+    color: #000;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+/* Table cells */
+.table th,
+.table td {
+    vertical-align: middle !important;
+    padding: 0.75rem 1rem;
+    font-size: 0.95rem;
+}
+
+/* Badges */
+.badge {
+    font-size: 0.85rem;
+    padding: 4px 10px;
+    border-radius: 8px;
+}
+
+/* Buttons */
+.btn-sm {
+    font-size: 0.8rem;
+    padding: 4px 8px;
+    margin: 0 2px;
+    transition: all 0.3s ease;
+}
+
+.btn-sm:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Optional: Responsive adjustments */
+@media (max-width: 576px) {
+    .table th,
+    .table td {
+        font-size: 0.85rem;
+        padding: 0.5rem 0.75rem;
+    }
+    .property-img {
+        width: 60px;
+        height: 45px;
+    }
+}
+
+/* Container adjustments to remove top space */
+.container {
+    padding-top: 0 !important;
+    margin-top: 0 !important;
+}

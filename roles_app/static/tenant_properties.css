@@ -1,0 +1,116 @@
+/* ===============================
+   Global Page Styling
+================================ */
+body {
+    background: linear-gradient(135deg, #f4f7fb, #eef2f7);
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    color: #222;
+}
+
+/* ===============================
+   Section Title
+================================ */
+.section-title {
+    font-size: 26px;
+    font-weight: 800;
+    margin-bottom: 25px;
+    color: #1f2933;
+}
+
+/* ===============================
+   Property Card
+================================ */
+.book-card {
+    background: rgba(255,255,255,0.95);
+    border-radius: 18px;
+    padding: 22px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+    transition: all 0.35s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.book-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 6px;
+    width: 100%;
+    background: linear-gradient(90deg, #007bff, #00c6ff);
+}
+
+.book-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 45px rgba(0,0,0,0.15);
+}
+
+/* ===============================
+   Card Content
+================================ */
+.book-card h5 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.book-card p {
+    font-size: 15px;
+    margin-bottom: 12px;
+    color: #555;
+}
+
+.book-card .badge {
+    font-size: 13px;
+    padding: 7px 14px;
+    border-radius: 20px;
+}
+
+/* ===============================
+   View Details Button
+================================ */
+.btn-details {
+    margin-top: 15px;
+    width: 100%;
+    background: linear-gradient(135deg, #007bff, #0056d2);
+    border: none;
+    padding: 12px;
+    border-radius: 14px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.btn-details:hover {
+    background: linear-gradient(135deg, #0056d2, #003e9f);
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* ===============================
+   No Data Box
+================================ */
+.no-data {
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    text-align: center;
+    font-size: 16px;
+    color: #666;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* ===============================
+   Responsive Enhancements
+================================ */
+@media (max-width: 768px) {
+    .section-title {
+        font-size: 22px;
+    }
+
+    .btn-back {
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+}

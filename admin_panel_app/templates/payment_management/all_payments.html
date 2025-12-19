@@ -1,0 +1,46 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<link rel="stylesheet" href="{% static 'all_payment.css' %}">
+
+<div class="payment-page">
+    <h1 class="page-title">All Payments</h1>
+    <div class="table-card">
+        <table>
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Tenant</th>
+                    <th>Owner</th>
+                    <th>Property</th>
+                    <th>Amount</th>
+                    <th>Status</th>
+                    <th>Date</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for payment in payments %}
+                <tr>
+                    <td>{{ forloop.counter }}</td>
+                    <td>{{ payment.tenant.username }}</td>
+                    <td>{{ payment.property.owner.username }}</td>
+                    <td>{{ payment.property.title }}</td>
+                    <td>Rs {{ payment.amount }}</td>
+                    <td>
+                        <span class="status {{ payment.status }}">
+                            {{ payment.status|title }}
+                        </span>
+                    </td>
+                    <td>{{ payment.created_at|date:"d M Y" }}</td>
+                </tr>
+                {% empty %}
+                <tr>
+                    <td colspan="7" class="no-data">No payments found</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</div>
+{% endblock %}

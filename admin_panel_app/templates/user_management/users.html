@@ -1,0 +1,86 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Users Management{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'use.css' %}">
+{% endblock %}
+
+{% block content %}
+<div class="users-page">
+
+    <h1 class="page-title">Users Management</h1>
+
+    <!-- OWNERS -->
+    <div class="card-custom">
+        <h3 class="section-title">Owners</h3>
+
+        <div class="table-responsive">
+            <table class="table table-hover align-middle">
+                <thead>
+                    <tr>
+                        <th>Username</th>
+                        <th>Email</th>
+                        <th>Phone</th>
+                        <th>Role</th>
+                        <th class="text-end">Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for owner in owners %}
+                    <tr>
+                        <td>{{ owner.username }}</td>
+                        <td>{{ owner.email }}</td>
+                        <td>{{ owner.phone_number }}</td>
+                        <td><span class="role-badge role-owner">Owner</span></td>
+                        <td class="text-end">
+                            <a href="{% url 'editUser' id=owner.id %}" class="btn btn-primary btn-sm">Edit</a>
+                            <a href="{% url 'deleteUser' id=owner.id %}" class="btn btn-danger btn-sm">Delete</a>
+                        </td>
+                    </tr>
+                    {% empty %}
+                    <tr><td colspan="5" class="text-center">No owners found</td></tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- TENANTS -->
+    <div class="card-custom">
+        <h3 class="section-title">Tenants</h3>
+
+        <div class="table-responsive">
+            <table class="table table-hover align-middle">
+                <thead>
+                    <tr>
+                        <th>Username</th>
+                        <th>Email</th>
+                        <th>Phone</th>
+                        <th>Role</th>
+                        <th class="text-end">Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for tenant in tenants %}
+                    <tr>
+                        <td>{{ tenant.username }}</td>
+                        <td>{{ tenant.email }}</td>
+                        <td>{{ tenant.phone_number }}</td>
+                        <td><span class="role-badge role-tenant">Tenant</span></td>
+                        <td class="text-end">
+                            <a href="{% url 'editUser' id=tenant.id %}" class="btn btn-primary btn-sm">Edit</a>
+                            <a href="{% url 'deleteUser' id=tenant.id %}" class="btn btn-danger btn-sm">Delete</a>
+                        </td>
+                    </tr>
+                    {% empty %}
+                    <tr><td colspan="5" class="text-center">No tenants found</td></tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+</div>
+{% endblock %}

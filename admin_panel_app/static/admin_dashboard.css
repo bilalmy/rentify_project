@@ -1,0 +1,102 @@
+
+/* Full page background */
+.dashboard-container {
+    min-height: 100vh;
+    padding: 80px 15px 50px 15px;
+    background: #f8f9fa; /* subtle off-white */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #1a1a1a; /* dark text for readability */
+}
+
+/* Intro Section */
+.intro-section {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.intro-section h1 {
+    font-size: 2.8rem;
+    font-weight: 700;
+    color: #0d3b66; /* deep blue */
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.15);
+}
+
+.intro-section p {
+    font-size: 1.2rem;
+    margin-top: 15px;
+    color: #1a1a1a;
+    max-width: 750px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.highlight {
+    color: #f95738; /* vibrant orange for emphasis */
+    font-weight: 700;
+}
+
+/* Stats Boxes */
+.stats-row {
+    justify-content: center;
+    margin-bottom: 40px;
+}
+
+.stats-box {
+    background: #ffffff; /* white box with shadow */
+    border-radius: 20px;
+    padding: 35px 25px;
+    text-align: center;
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.stats-box h3 {
+    font-size: 2.2rem;
+    font-weight: 800;
+    margin-bottom: 12px;
+    color: #0d3b66; /* deep blue */
+}
+
+.stats-box p {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #333333;
+}
+
+/* Hover effect */
+.stats-box:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+    background: #e0f7fa; /* subtle cyan on hover */
+}
+
+/* About Section */
+.about-section {
+    margin-top: 50px;
+    color: #1a1a1a;
+}
+
+.about-text {
+    font-size: 1.15rem;
+    line-height: 1.8;
+    max-width: 950px;
+    margin-left: auto;
+    margin-right: auto;
+    color: #333333;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .intro-section h1 {
+        font-size: 2rem;
+    }
+    .intro-section p {
+        font-size: 1rem;
+    }
+    .stats-box h3 {
+        font-size: 1.8rem;
+    }
+    .about-text {
+        font-size: 1rem;
+    }
+}

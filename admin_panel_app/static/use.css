@@ -1,0 +1,144 @@
+/* ===== USERS PAGE STYLES ===== */
+.users-page {
+    background: #f4f6f8;
+    min-height: 100vh;
+    padding: 20px 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+}
+
+/* ===== PAGE TITLE ===== */
+.users-page .page-title {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #222;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* ===== CARDS ===== */
+.users-page .card-custom {
+    background: linear-gradient(145deg, #ffffff, #e6f0ff);
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    padding: 25px;
+    margin-bottom: 30px;
+    transition: all 0.3s ease;
+}
+
+.users-page .card-custom:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+.users-page .card-custom h3 {
+    font-size: 1.6rem;
+    font-weight: 600;
+    color: #0d6efd;
+    margin-bottom: 15px;
+}
+
+/* ===== TABLE ===== */
+.users-page .table {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.users-page .table thead {
+    background: rgba(13, 110, 253, 0.1);
+    backdrop-filter: blur(6px);
+}
+
+.users-page .table thead th {
+    font-weight: 700;
+    color: #0d6efd;
+    text-transform: uppercase;
+    font-size: 0.95rem;
+}
+
+.users-page .table td, 
+.users-page .table th {
+    vertical-align: middle !important;
+    font-size: 0.95rem;
+    padding: 0.75rem 1rem;
+}
+
+.users-page .table-hover tbody tr:hover {
+    background: rgba(13, 110, 253, 0.05);
+    cursor: pointer;
+}
+
+/* ===== ROLE BADGES ===== */
+.users-page .role-badge {
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #fff;
+    transition: all 0.3s ease;
+}
+
+.users-page .role-owner {
+    background: linear-gradient(45deg, #6c63ff, #4d47ff);
+    box-shadow: 0 4px 10px rgba(108, 99, 255, 0.4);
+}
+
+.users-page .role-tenant {
+    background: linear-gradient(45deg, #28a745, #20c997);
+    box-shadow: 0 4px 10px rgba(40, 167, 69, 0.4);
+}
+
+/* ===== BUTTONS ===== */
+.users-page .btn-custom {
+    font-size: 0.85rem;
+    padding: 6px 14px;
+    border-radius: 12px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.users-page .btn-custom:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.users-page .btn-primary {
+    background: linear-gradient(45deg, #0d6efd, #0a58ca);
+    border: none;
+}
+
+.users-page .btn-primary:hover {
+    background: linear-gradient(45deg, #0a58ca, #084298);
+}
+
+.users-page .btn-danger {
+    background: linear-gradient(45deg, #dc3545, #b02a37);
+    border: none;
+}
+
+.users-page .btn-danger:hover {
+    background: linear-gradient(45deg, #b02a37, #842029);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .users-page .table td,
+    .users-page .table th {
+        font-size: 0.85rem;
+        padding: 0.5rem 0.75rem;
+    }
+
+    .users-page .card-custom {
+        padding: 15px;
+    }
+
+    .users-page .page-title {
+        font-size: 1.9rem;
+    }
+
+    .users-page .card-custom h3 {
+        font-size: 1.4rem;
+    }
+}

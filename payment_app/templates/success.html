@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Successful</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background: linear-gradient(135deg, #e0f7fa, #e8f5e9);
+            font-family: "Poppins", sans-serif;
+            min-height: 100vh;
+        }
+
+        .card-success {
+            border-radius: 15px;
+            max-width: 500px;
+            margin: 50px auto;
+            padding: 30px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+
+        .btn-home {
+            border-radius: 10px;
+            padding: 10px 25px;
+            font-weight: 500;
+        }
+
+        .list-group-item strong {
+            width: 150px;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="card card-success text-center">
+        <h2 class="text-success mb-3">✅ Payment Successful</h2>
+        <p class="lead mb-4">Thank you for your payment!</p>
+
+        <hr>
+
+        <h5 class="mb-3">Payment Details</h5>
+        <ul class="list-group list-group-flush mb-4">
+            <li class="list-group-item"><strong>Book:</strong> {{ Book_name }}</li>
+            <li class="list-group-item"><strong>Amount:</strong> {{ amount }} {{ currency }}</li>
+            <li class="list-group-item"><strong>Status:</strong> {{ payment_status }}</li>
+            <li class="list-group-item"><strong>Transaction ID:</strong> {{ transaction_id }}</li>
+            <li class="list-group-item"><strong>Customer Email:</strong> {{ customer_email }}</li>
+        </ul>
+
+        <a href="{% url 'tenant_dashboard' %}">
+            <button class="btn btn-primary btn-home">Go to Dashboard</button>
+        </a>
+    </div>
+</div>
+
+</body>
+</html>
